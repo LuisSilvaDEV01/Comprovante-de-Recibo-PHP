@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <title>--Formulário Contato--</title>
+  <meta charset="utf-8" />
+  <link href="ContatoEstilo.css" rel="stylesheet" media="all" />
+  <script src="JavaScript1.js"></script>
+</head>
+
+<body>
+  <form name="meu_form" method="post" action="recibo.php">
+
+    <h1>Entre em contato</h1>
+
+    <input type="text" id="nomeid" placeholder="Tiago Vale" required="required" name="nome" />
+    <label for="nomeid">Nome</label>
+
+    <input type="tel" id="foneid" placeholder="(xx)xx-xx-xx-xx" name="fone" />
+    <label for="foneid">Fone</label>
+
+    <input type="email" id="emailid" placeholder="fulano@mail.com" name="email" />
+    <label for="emailid">Email</label>
+
+    <textarea name="mensagem" placeholder="Deixe sua opinião"></textarea>
+
+    <input type="submit" class="enviar" onclick="Enviar();" value="Enviar" />
+  </form>
+</body>
+
+</html>
